@@ -1,0 +1,64 @@
+{
+  "applicants": [
+    {
+      "applicant_id": "APP001",
+      "age": 35,
+      "income": 75000,
+      "employment_type": "employed",
+      "credit_score": 750,
+      "loan_amount": 300000,
+      "loan_tenure": 20,
+      "existing_liabilities": 50000,
+      "location": "New York",
+      "timestamp": "2024-01-15T10:30:00Z"
+    },
+    {
+      "applicant_id": "APP002",
+      "age": 28,
+      "income": 45000,
+      "employment_type": "employed",
+      "credit_score": 620,
+      "loan_amount": 250000,
+      "loan_tenure": 15,
+      "existing_liabilities": 100000,
+      "location": "Los Angeles",
+      "timestamp": "2024-01-15T11:00:00Z"
+    },
+    {
+      "applicant_id": "APP003",
+      "age": 45,
+      "income": 120000,
+      "employment_type": "self_employed",
+      "credit_score": 680,
+      "loan_amount": 500000,
+      "loan_tenure": 25,
+      "existing_liabilities": 200000,
+      "location": "San Francisco",
+      "timestamp": "2024-01-15T11:30:00Z"
+    },
+    {
+      "applicant_id": "APP004",
+      "age": 55,
+      "income": 35000,
+      "employment_type": "unemployed",
+      "credit_score": 550,
+      "loan_amount": 200000,
+      "loan_tenure": 10,
+      "existing_liabilities": 150000,
+      "location": "Chicago",
+      "timestamp": "2024-01-15T12:00:00Z"
+    },
+    {
+      "applicant_id": "APP005",
+      "age": 32,
+      "income": 95000,
+      "employment_type": "employed",
+      "credit_score": 780,
+      "loan_amount": 400000,
+      "loan_tenure": 20,
+      "existing_liabilities": 80000,
+      "location": "Boston",
+      "timestamp": "2024-01-15T12:30:00Z"
+    }
+  ]
+}
