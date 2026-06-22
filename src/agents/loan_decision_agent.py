@@ -285,7 +285,7 @@ class LoanDecisionAgent:
 
         # Add anomalies if present
         for anomaly in anomalies:
-            factors.append(f"ANOMALY: {anomaly[:80]}")
+            factors.append(anomaly)
 
         # Sort by impact and take top factors
         factor_impacts.sort(reverse=True, key=lambda x: x[0])

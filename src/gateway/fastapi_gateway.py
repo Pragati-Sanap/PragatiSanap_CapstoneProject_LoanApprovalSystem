@@ -223,7 +223,7 @@ class APIGateway:
             "profile_analysis": {
                 "income_stability_score": profile.get("income_stability_score", 0),
                 "employment_risk": profile.get("employment_risk", 0),
-                "credit_history": profile.get("credit_history", ""),
+                "credit_history": profile.get("credit_history_summary") or profile.get("credit_history") or "Standard",
                 "completeness": profile.get("completeness", {})
             },
             "financial_analysis": {

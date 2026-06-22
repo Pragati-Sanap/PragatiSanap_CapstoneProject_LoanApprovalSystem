@@ -191,7 +191,7 @@ def display_application_form():
         with st.spinner("🔄 Analyzing application..."):
             result = analyze_loan(applicant_data)
 
-        if "error" in result:
+        if result.get("error"):
             st.error(f"❌ Error: {result['error']}")
         else:
             return result
@@ -263,9 +263,10 @@ def display_profile_analysis(result):
         )
 
     with col3:
+        credit_history = profile.get("credit_history")
         st.metric(
             "Credit History",
-            profile.get("credit_history", "N/A")
+            credit_history if credit_history else "N/A"
         )
 
     with col4:
